@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0e0e1e;
+  color: #f1f1f1;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.App {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #00ffcc;
+  letter-spacing: 1px;
+}
+
+.toolbar {
+  background: linear-gradient(90deg, #00ffcc, #3366ff);
+  color: #fff;
+  padding: 0.7rem 1rem;
+  font-weight: bold;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  font-size: 1rem;
+}
+
+textarea {
+  width: 100%;
+  min-height: 250px;
+  background-color: #1c1c2b;
+  color: #f1f1f1;
+  padding: 1rem;
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  line-height: 1.5;
+}
+
+#preview {
+  background-color: #1c1c2b;
+  padding: 1rem;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  line-height: 1.6;
+}
+
+.editorWrap,
+.previewWrap {
+  margin-bottom: 2rem;
+  box-shadow: 0 0 10px #00ffcc33;
+  border-radius: 8px;
+}
